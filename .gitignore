@@ -1,0 +1,24 @@
+.env
+.venv
+dmms
+json_automotive_assembly_risque
+json_Chemicals_risks
+json_theme_AI
+json_theme_business_building_all_industry
+json_theme_DevOps
+json_theme_digitale
+json_theme_financial_services
+json_theme_growth-marketing-and-sales_all_industry
+json_theme_geopolitics
+json_theme_implementation_all_industry
+json_theme_ESG_all_industry
+json_risk_all_industry
+json_theme_transformation
+json_theme_technology
+json_theme_Sustainability_all_industry
+json_theme_risk_all_industry
+json_theme_operation
+json_theme_Strategy_all_industry
+testdata
+json_theme_industry 4.0
+utilitiesdmm.json
